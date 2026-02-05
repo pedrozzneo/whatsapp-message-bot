@@ -7,7 +7,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.keys import Keys
 
-def filter(addedContacts, profile):
+def filter(contacts, profile):
     if profile == "thiago":
         filter = "Thai Fibra Otica" 
     elif profile == "pedro":
@@ -17,21 +17,21 @@ def filter(addedContacts, profile):
     
     # Actually filter the list (try with slice afterwards)
     while True:
-        contact = addedContacts.pop(0)
+        contact = contacts.pop(0)
         if contact == filter:
-            addedContacts.append(contact)
-            return addedContacts
+            contacts.append(contact)
+            return contacts
 
-def message(driver, addedContacts, profile):
+def message(driver, contacts, profile):
     # Path to get the images from
     clipboardPath = fr"C:\Users\pedro\Documents\Code\whatsapp\images\{profile}"
     
     i = 0
-    while addedContacts != [] and i < 50:
+    while contacts != [] and i < 50:
         time.sleep(random.randint(20, 45))
         try:
             # Get the first contact in the list
-            contact = addedContacts.pop(0)
+            contact = contacts.pop(0)
 
             # Search for the contact
             utils.search(contact, driver)
@@ -81,13 +81,14 @@ def message(driver, addedContacts, profile):
             time.sleep(random.randint(20, 45))
             
             i += 1
-            print(f"Mensagem para {contact} - {i} bem sucedida, {len(addedContacts)} restantes")
+            print(f"Mensagem para {contact} - {i} bem sucedida, {len(contacts)} restantes")
+
         except:
             # Log the error
             print(f"❌ Erro ao enviar mensagem para {contact}")
 
             # Re-add the contact to the list for retry
-            addedContacts.append(contact) 
+            contacts.append(contact) 
             continue
 
 def build(driver):
@@ -100,7 +101,6 @@ def build(driver):
 
     end = False
     while not end:
-        time.sleep(3)
         # Find the group of contacts
         try:
             # log
