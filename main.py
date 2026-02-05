@@ -9,30 +9,24 @@ def main(profile):
     # Set chrome driver and open whatsapp
     driver = d.set(profile)
     driver.get("https://web.whatsapp.com")
-    time.sleep(30)
 
-    # Filter "lista" contacts until it's successfull
+    # Search for fibra contacts as soon as the whatsapp web is loaded
     success = False
     while not success:
         try:
             utils.search("fibra", driver)
             success = True
-            time.sleep(53)
+            time.sleep(7)
         except:
             continue
 
-    # Build all the lists
-    addedContacts, removedContacts, errors, equalNames= list.build(driver)
-
-    # Print them
-    utils.show(addedContacts, removedContacts, errors, equalNames)
-
-    # Start with a specific contact
-    addedContacts = list.filter(addedContacts, profile)
-    utils.show(addedContacts, removedContacts, errors, equalNames)
+    # Read the list of contacts
+    f = open(f"lists/{profile}/{profile}List.txt", "r", encoding="utf-8")
+    contacts = f.readlines()
+    f.close()
 
     # Message each contact
-    list.message(driver, addedContacts, profile)
+    list.message(driver, contacts, profile)
     driver.quit()
 
 # Each profile runs in a different time of the day
