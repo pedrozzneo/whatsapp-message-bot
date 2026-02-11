@@ -16,14 +16,17 @@ def main(profile):
         try:
             utils.search("fibra", driver)
             success = True
-            time.sleep(7)
+            time.sleep(3)
         except:
             continue
 
-    # Read the list of contacts
-    f = open(f"lists/{profile}/{profile}List.txt", "r", encoding="utf-8")
-    contacts = f.readlines()
-    f.close()
+    time.sleep(10)
+    contacts = list.build(driver)
+
+    # Open the list of contacts
+    # f = open(f"lists/{profile}/{profile}List.txt", "r", encoding="utf-8")
+    # contacts = [line.strip() for line in f.readlines()]
+    # f.close()
 
     # Message each contact
     list.message(driver, contacts, profile)
@@ -32,9 +35,9 @@ def main(profile):
 # Each profile runs in a different time of the day
 while True:
     agora = datetime.now()
-    if agora.hour >= 7 and agora.hour <= 8:
+    if agora.hour == 13 and agora.minute <= 20:
         main("thiago")
-    elif agora.hour >= 10 and agora.hour <= 11:
+    elif agora.hour == 10 and agora.minute < 10:
         main("pedro")
-    elif agora.hour >= 13 and agora.hour <= 14:
+    elif agora.hour >= 13 and agora.minute <= 10:
         main("flavia")

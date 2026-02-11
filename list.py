@@ -7,35 +7,21 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.keys import Keys
 
-def filter(contacts, profile):
-    if profile == "thiago":
-        filter = "Thai Fibra Otica" 
-    elif profile == "pedro":
-        filter = "2- Talita Clinica Oma Fibras Oticas"
-    elif profile == "flavia":
-        filter = "Thiago Miciei Fibra Otica" 
-    
-    # Actually filter the list (try with slice afterwards)
-    while True:
-        contact = contacts.pop(0)
-        if contact == filter:
-            contacts.append(contact)
-            return contacts
-
 def message(driver, contacts, profile):
     # Path to get the images from
     clipboardPath = fr"C:\Users\pedro\Documents\Code\whatsapp\images\{profile}"
     
     i = 0
-    while contacts != [] and i < 50:
-        time.sleep(random.randint(20, 45))
+    while  i < 50:
+        time.sleep(random.randint(5, 30))
         try:
-            # Get the first contact in the list
-            contact = contacts.pop(0)
+            # Get the last contact in the list
+            contact = contacts.pop(-1)
+            print(contact)
 
             # Search for the contact
             utils.search(contact, driver)
-            time.sleep(random.randint(20, 45))
+            time.sleep(random.randint(5, 30))
 
             # Find the right contact reference and click it
             reference = 2
@@ -45,6 +31,7 @@ def message(driver, contacts, profile):
                 element = WebDriverWait(driver, 10).until(
                     EC.element_to_be_clickable((By.XPATH, f"(//div[@class='x10l6tqk xh8yej3 x1g42fcv'])[{reference}]"))
                 )
+                print(f"name: {name} contact: {contact}")
                 name = element.text.split('\n')[0].strip()
                 reference += 1
                 
@@ -54,7 +41,8 @@ def message(driver, contacts, profile):
                     break
 
             element.click()
-            time.sleep(random.randint(20, 45))
+            print("clicked")
+            time.sleep(random.randint(5, 30))
 
             # Make the input field empty
             ActionChains(driver).key_down(Keys.CONTROL).send_keys("a").key_up(Keys.CONTROL).send_keys(Keys.BACKSPACE).perform()
@@ -64,7 +52,7 @@ def message(driver, contacts, profile):
 
             # Paste it
             ActionChains(driver).key_down(Keys.CONTROL).send_keys("v").key_up(Keys.CONTROL).perform()
-            time.sleep(random.randint(20, 45))
+            time.sleep(random.randint(5, 30))
 
             # Send it
             try:
@@ -78,18 +66,31 @@ def message(driver, contacts, profile):
                     EC.element_to_be_clickable((By.CSS_SELECTOR, 'div[aria-label="Send"]'))
                 )
             send_button.click()
-            time.sleep(random.randint(20, 45))
+            time.sleep(random.randint(5, 30))
+
+            # Get the file list path
+            # list_file_path = f"lists/{profile}/{profile}List.txt"
             
+            # # Open the file and read the lines
+            # f = open(list_file_path, "r", encoding="utf-8")
+            # lines = f.readlines()
+            # f.close()
+
+            # # Remove the contact
+            # lines.pop(-1)
+
+            # Write the new list to the file
+            # f = open(list_file_path, "w", encoding="utf-8")
+            # for line in lines:
+            #     f.write(line)
+            # f.close()
+
             i += 1
             print(f"Mensagem para {contact} - {i} bem sucedida, {len(contacts)} restantes")
 
-        except:
-            # Log the error
-            print(f"❌ Erro ao enviar mensagem para {contact}")
-
-            # Re-add the contact to the list for retry
-            contacts.append(contact) 
-            continue
+        except Exception as e:
+            print(f"❌ Erro ao enviar mensagem para {contact}: {e}") 
+            continue           
 
 def build(driver):
     addedContacts = []
@@ -169,6 +170,10 @@ def build(driver):
         # Quit the loop
         if end:
             print("End of contacts reached.")
+            for i in range(10):
+                addedContacts.pop(-1)
+                addedContacts.pop(-1)
+                addedContacts.pop(-1)
             break
 
         # Scroll down to the next group of contacts

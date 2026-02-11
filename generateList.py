@@ -37,5 +37,5 @@ def main(profile):
     driver.quit()
 
 # Choose a profile to generate the list
-profile = "pedro"
+profile = "thiago"
 main(profile)
