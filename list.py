@@ -12,7 +12,8 @@ def message(driver, addedContacts, profile):
     clipboardPath = fr"C:\Users\pedro\Documents\Code\whatsapp\images\{profile}"
     
     contador = 0
-    while addedContacts != [] and contador < 30:
+    quantity = 30
+    while addedContacts != [] and contador < quantity:
         time.sleep(10)
         try:
             # Get the first contact in the list
@@ -81,6 +82,6 @@ def message(driver, addedContacts, profile):
                     addedContactsFile.write(addedContacts[i] + '\n')
             
             contador += 1
-            print(f"Mensagem para {contact} - {contador} bem sucedida, {len(addedContacts)} restantes")
+            print(f"Mensagem para {contact} - {contador} bem sucedida de {quantity}, {len(addedContacts)} contatos restantes")
         except:
             print(f"❌ Erro ao enviar mensagem para {contact}")
