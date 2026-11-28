@@ -98,4 +98,4 @@ def build(profile):
         for i in range(len(addedContacts)):
             addedContactsFile.write(addedContacts[i] + '\n')
 
-build("flavia")
+build("thiago")

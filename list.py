@@ -12,7 +12,7 @@ def message(driver, addedContacts, profile):
     clipboardPath = fr"C:\Users\pedro\Documents\Code\whatsapp\images\{profile}"
     
     contador = 0
-    quantity = 30
+    quantity = 40
     while addedContacts != [] and contador < quantity:
         time.sleep(10)
         try:
@@ -67,14 +67,22 @@ def message(driver, addedContacts, profile):
                 send_button = WebDriverWait(driver, 5).until(
                     EC.element_to_be_clickable((By.XPATH, "//div[@aria-label='Enviar']"))
                 )
+                send_button.click()
             except:
+                print("failed portuguese reference")
+            
+            try:
                 # English
                 send_button = WebDriverWait(driver, 5).until(
                     EC.element_to_be_clickable((By.CSS_SELECTOR, 'div[aria-label="Send"]'))
                 )
-
-            send_button.click()
-            time.sleep(10)
+                send_button.click()
+            except:
+                print("failed english reference")
+                actions = ActionChains(driver)
+                actions.send_keys(Keys.ENTER).perform()
+                
+            time.sleep(5)
 
             #Remove contact from list
             with open(f"lists/{profile}/addedContacts.txt", "w", encoding="utf-8") as addedContactsFile:
