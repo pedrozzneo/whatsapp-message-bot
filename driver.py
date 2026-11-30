@@ -7,7 +7,7 @@ import os
 def set(profile):
     # Create Chrome options
     chrome_options = Options()
-    base_path = r"C:\Users\pedro\seleniumProfiles"
+    base_path = os.path.join(os.path.expanduser("~"), "seleniumProfiles")
 
     # Set user data directory (persistent profile)
     selenium_data_dir = os.path.join(base_path, profile)

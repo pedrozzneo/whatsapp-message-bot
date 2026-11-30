@@ -6,11 +6,15 @@ import time
 from datetime import datetime
 
 def main(profile):
+    with open(f"lists/{profile}/addedContacts.txt", "r", encoding="utf-8") as addedContactsFile:
+        contacts = [line.strip() for line in addedContactsFile.read().split("\n") if line.strip()]
+
+    if not contacts:
+        print(f"Lista de {profile} vazia, nada para enviar")
+        return
+
     driver = d.set(profile)
     driver.get("https://web.whatsapp.com")
-
-    with open(f"lists/{profile}/addedContacts.txt", "r", encoding="utf-8") as addedContactsFile:
-        contacts = addedContactsFile.read().split("\n")
 
     list.message(driver, contacts, profile)
     driver.quit()

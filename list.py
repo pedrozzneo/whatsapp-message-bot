@@ -1,5 +1,6 @@
 from selenium.webdriver.common.by import By
 import utils
+import os
 import time
 import random
 from selenium.webdriver.common.action_chains import ActionChains
@@ -9,7 +10,10 @@ from selenium.webdriver.common.keys import Keys
 
 def message(driver, addedContacts, profile):
     # Path to get the images from
-    clipboardPath = fr"C:\Users\pedro\Documents\Code\whatsapp\images\{profile}"
+    clipboardPath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "images", profile)
+
+    # Never search for an empty name: it would list every chat
+    addedContacts[:] = [c.strip() for c in addedContacts if c.strip()]
     
     contador = 0
     quantity = 40
