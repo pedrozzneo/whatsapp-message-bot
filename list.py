@@ -38,13 +38,22 @@ def message(driver, addedContacts, profile):
             except Exception as e:
                 print(f"unable to find a group of contacts {str(e)}")
 
+            # Only accept a result whose name is exactly the searched contact
+            name = None
             for i in range(contactsAmount):
                 try:
                     # Get the name of the contact
-                    name = group[i].text.split('\n')[0].strip()
-                    print(f"{name} was found")
+                    found = group[i].text.split('\n')[0].strip()
+                    print(f"{found} was found")
+                    if found == contact:
+                        name = found
+                        break
                 except:
                     print("no names")
+
+            if name is None:
+                print(f"⚠️ {contact} não encontrado com nome exato, pulando")
+                continue
 
             time.sleep(random.randint(5, 10))
 
@@ -53,7 +62,9 @@ def message(driver, addedContacts, profile):
                 clicklableContact.click()
                 print("contact clicked")
             except:
-                print("failed clicking the contact")
+                # Without the click the image would go to whatever chat is open
+                print(f"⚠️ falha ao clicar em {contact}, pulando")
+                continue
 
             # Make the input field empty
             ActionChains(driver).key_down(Keys.CONTROL).send_keys("a").key_up(Keys.CONTROL).send_keys(Keys.BACKSPACE).perform()
