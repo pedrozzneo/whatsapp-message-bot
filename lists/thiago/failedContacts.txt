@@ -1,0 +1,130 @@
+2026-11-30 16:11:55 | Paulo Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:12:26 | Thais Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:12:56 | Angela Vidi Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:13:27 | Nisrin Jebai Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:13:58 | Bruna Santos Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:14:29 | Prof Jéssica Araújo Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:15:00 | Thai Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:15:31 | Ariel Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:16:01 | Camyla Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:16:32 | Samanta Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:17:03 | Jessica Fibra Otica Miyagawa | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:17:34 | Cinara Quina Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:18:05 | Fabiana Volpi Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:18:35 | Adilson F. de Moraes Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:19:06 | Leticia Fibra Radial | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:19:37 | João Fibra Radial Batista V Carvalho | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:20:08 | Talita Pós Operatório Clínica Franck Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:20:39 | Giane F. Silva Zaninete Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:21:10 | Josiany Resplandes Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:21:40 | Poliana Milreu Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:22:11 | Hevilim Gerência Angiocare Fibra Radial | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:22:42 | Paulo Ganacini Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:23:13 | Dra Shirley Dias Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:23:44 | RH Grupo Bertolini Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:25:26 | Posvenda Diego Fibra Otica Sulllaser | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:25:57 | Mariana Marques Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:26:27 | Juliane Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:26:58 | Dra Carina Biomedica Est. Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-11-30 16:52:08 | Danielle Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-9" style="z-index: 999991; transition: none; height: 76px; transform: translateY(620px);">...</div> is not clickable at po
+2026-11-30 17:00:12 | Bruna Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-14" style="z-index: 999986; transition: none; height: 76px; transform: translateY(1000px);">...</div> is not clickable at 
+2026-11-30 17:00:50 | Gabrielle Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-8" style="z-index: 999992; transition: none; height: 76px; transform: translateY(544px);">...</div> is not clickable at po
+2026-12-01 08:44:27 | Ane Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 08:48:37 | Oli Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 08:49:15 | Gabi Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-15" style="z-index: 999985; transition: none; height: 76px; transform: translateY(1076px);">...</div> is not clickable at 
+2026-12-01 08:49:56 | Camila Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-13" style="z-index: 999987; transition: none; height: 76px; transform: translateY(924px);">...</div> is not clickable at p
+2026-12-01 09:03:56 | Ana Woyakewicz Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:04:27 | COMPRAS - Dimensão Hosp. Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:04:57 | Jeniffer Fibra Otica Fernandes | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:05:28 | Luiza Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:05:59 | Renata Fibra Otica Camila Vascular | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:06:30 | Marcela Grisoste Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:07:02 | HF Laser Nicolas Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:07:32 | Lidia Instituto Harmonize Itatiba Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:08:03 | João Guilherme Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:08:34 | Bruna Mucci Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:09:05 | Alan Ribeiro Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:09:36 | Natália Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:10:07 | Denise Fibra Otica Leao | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:10:37 | Anita Fibra Otica Orçamentos | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:11:08 | Amanda Scharm Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:11:39 | Thainá - Realize Locações Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:12:10 | Thatyane Handere Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:12:40 | Leticia Oba Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:13:11 | Thais Muniz Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:13:42 | Suellen Beraldo Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:14:13 | Yasmim Fibra Otica Portela | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:14:44 | Paula Gislaine Ivankio Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:15:14 | Karine Fibra Otica Carvalho | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:15:45 | Larissa Fibra Otica Machado | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:16:16 | Thaís Fibra Otica Marques | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:16:47 | Gabriella Pedrotti Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:17:18 | Stephanie Dellatesta Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:17:48 | Ana Cláudia Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:18:19 | Carol Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:18:50 | Vagner Lourdes Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:19:21 | Marcia Souto Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:19:51 | Dra Aline Medici Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:20:22 | Mariana Fibra Otica B. Zenteno | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:20:53 | Dra Joceli Dalbosco Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:21:24 | Bruna Zani Fibra Otica ISP Shopvita | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:21:54 | Lucas Fibra Otica Luquetti | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:22:25 | Allanis Nutrapele Cursos Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:22:56 | Dra Viviane Crivellaro Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:23:27 | James Fibra Otica Dean Vascular | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:23:58 | Mariana Cesetti ETTE Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:24:28 | Mundi Dephilaser Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:24:59 | Ana Picolini Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:25:30 | Amanda Fibra Otica Cinthia | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:26:01 | Rosiris Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:26:31 | Monique Alba Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:27:02 | Dra Thamiris Fonseca Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:27:33 | Liliane Fibra Otica Radial | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:28:04 | Aline AR Center Fibra Otica Vita Flex | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:28:35 | Fernanda Zanini Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:29:06 | Rodney Fibra Otica Amorety | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:29:36 | Dra Larissa Fernandes Pimentel Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:30:07 | Diana Fibra Otica Ferreira | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:30:38 | WL Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:31:09 | Tadaaki Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:31:40 | DLN ASSISTÊNCIA TÉCNICA Luciano Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:32:11 | Dra Jamile Carratte Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:32:42 | Mara Fernanda Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:33:13 | Flávia Batista Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:33:43 | Juliana Marques Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:34:14 | Dra. Jessica Aguiar Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:34:45 | Fernanda Fibra Otica Locação | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:35:16 | Tatiana Fioravante Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:35:47 | Cristiano Calligaris Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:36:17 | Marcio Teixeira Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:36:48 | Virginia Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:37:19 | Daniele Botoesthetic Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:37:50 | Leonardo Amaral Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:50:37 | Mariela Camargo Dermatologia e Cosmiatria Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-01 09:51:13 | Fabricio Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-6" style="z-index: 999994; transition: none; height: 76px; transform: translateY(392px);">...</div> is not clickable at po
+2026-12-01 09:54:19 | Sarita Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-6" style="z-index: 999994; transition: none; height: 76px; transform: translateY(392px);">...</div> is not clickable at po
+2026-12-01 09:56:12 | Cristian Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-9" style="z-index: 999991; transition: none; height: 76px; transform: translateY(620px);">...</div> is not clickable at po
+2026-12-01 14:34:54 | Alex Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-6" style="z-index: 999994; transition: none; height: 76px; transform: translateY(392px);">...</div> is not clickable at po
+2026-12-01 14:49:01 | Carlos Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-8" style="z-index: 999992; transition: none; height: 76px; transform: translateY(544px);">...</div> is not clickable at po
+2026-12-01 14:52:08 | Tatiana Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-6" style="z-index: 999994; transition: none; height: 76px; transform: translateY(392px);">...</div> is not clickable at po
+2026-12-01 14:57:40 | Jessica Fibra Otica | falha ao clicar no contato: ElementClickInterceptedException Message: element click intercepted: Element <div class="x10l6tqk xh8yej3 x1g42fcv" role="row" data-testid="list-item-11" style="z-index: 999989; transition: none; height: 76px; transform: translateY(772px);">...</div> is not clickable at p
+2026-12-02 09:00:06 | Gislaine Estetica Fibra Otica | falha ao clicar no contato: TimeoutException Message: Stacktrace: Symbols not available. Dumping unresolved backtrace: (No symbol) [0x7ff6b3470f05] (No symbol) [0x7ff6b3371db0] (No symbol) [0x7ff6b31f3433] (No symbol) [0x7ff6b3a35fb1] (No symbol) [0x7ff6b3a3620c] (No symbol) [0x7ff6b3a64607] (No sym
+2026-12-02 09:13:00 | Rose Marc Fibra Otica | falha ao clicar no contato: TimeoutException Message: Stacktrace: Symbols not available. Dumping unresolved backtrace: (No symbol) [0x7ff6b3470f05] (No symbol) [0x7ff6b3371db0] (No symbol) [0x7ff6b31f3433] (No symbol) [0x7ff6b3a35fb1] (No symbol) [0x7ff6b3a3620c] (No symbol) [0x7ff6b3a64607] (No sym
+2026-12-02 14:36:38 | San Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-02 14:39:37 | Paula Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-02 14:44:57 | Ivana Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-03 09:24:46 | Raquel Fibra Otica Lobo | nome exato não encontrado nos resultados da pesquisa
+2026-12-04 09:15:09 | Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-04 14:26:45 | Jana Clínica Giselle Oliveira Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-07 14:12:04 | Desconhecido Fibra Otica | falha ao clicar no contato: TimeoutException Message: Stacktrace: Symbols not available. Dumping unresolved backtrace: (No symbol) [0x7ff73dd72c85] (No symbol) [0x7ff73dc74b20] (No symbol) [0x7ff73dae4313] (No symbol) [0x7ff73e2efb11] (No symbol) [0x7ff73e2efd6c] (No symbol) [0x7ff73e31e117] (No sym
+2026-12-07 14:38:09 | Fibra Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-09 10:35:30 | Ana Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-09 14:22:11 | Janaina Moraes Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-11 14:17:18 | Taíze Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-11 14:20:14 | Rafaela - Instituto Dra Paula Paes Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-11 14:20:45 | Consultório Dr Emerson Secretaria Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-11 14:35:52 | Julia Suporte Clínico Portal Derme Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-11 14:49:42 | Ale Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-14 09:09:12 | Viviane Brandhão Fibra Otica | nome exato não encontrado nos resultados da pesquisa
+2026-12-14 09:49:58 | Ariane Zammataro Fibra Otica Esposa Kaio | nome exato não encontrado nos resultados da pesquisa
+2026-12-15 09:40:58 | Michele Fibra Otica Correia | nome exato não encontrado nos resultados da pesquisa

@@ -20,12 +20,10 @@ def main(profile):
     driver.quit()
 
 
-main("flavia")
-
 while True:
     agora = datetime.now()
 
-    if agora.hour == 16 or agora.hour == 8:
+    if agora.hour == 14 or agora.hour == 9:
         main("thiago")
         # main("pedro")
         # main("flavia")
@@ -33,12 +31,4 @@ while True:
 
     time.sleep(57)
 
-# main("thiago")
-# main("pedro")
 
-
-
-
-# flavia logado como thiago
-# main("pedro")
-# main("flavia")

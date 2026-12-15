@@ -1,0 +1,2 @@
+2026-12-09 12:43:19 | Dra. Priscilla Gatti Cursos & Atendimentos Fibra Motica | nome exato não encontrado nos resultados da pesquisa
+2026-12-09 13:14:25 | Roneda  Boscaglia Fibras Óticas | falha ao clicar no contato: TimeoutException Message: Stacktrace: Symbols not available. Dumping unresolved backtrace: (No symbol) [0x7ff7b7ec2c85] (No symbol) [0x7ff7b7dc4b20] (No symbol) [0x7ff7b7c34313] (No symbol) [0x7ff7b843fb11] (No symbol) [0x7ff7b843fd6c] (No symbol) [0x7ff7b846e117] (No sym
